@@ -128,3 +128,9 @@ Here are some photos of the Movexa Smart Gesture-Controlled Wheelchair prototype
 ![Movexa Project 3](Images/WhatsApp%20Image%202026-12-23%20at%2010.32.03%20PM%20%281%29.jpeg)
 
 ![Movexa Project 4](Images/WhatsApp%20Image%202026-12-23%20at%2010.32.03%20PM.jpeg)
+
+## 🔌 Wiring Diagram
+
+The following diagram illustrates the wheelchair's electronic connections, including the Arduino Uno, HC-05 Bluetooth module, L298N motor driver, and DC motors.
+
+![Movexa Wiring Diagram](Images/WhatsApp%20Image%202026-12-23%20at%2011.14.55%20PM.jpeg)
