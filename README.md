@@ -116,3 +116,15 @@ These are potential improvements, not claims about features already implemented:
 ## License
 
 No license has been added yet. Until a license is selected, the repository should be treated as having all rights reserved by its owner(s).
+
+## 📸 Project Gallery
+
+Here are some photos of the Movexa Smart Gesture-Controlled Wheelchair prototype.
+
+![Movexa Project 1](Images/WhatsApp%20Image%202026-12-23%20at%2010.32.02%20PM%20%281%29.jpeg)
+
+![Movexa Project 2](Images/WhatsApp%20Image%202026-12-23%20at%2010.32.02%20PM.jpeg)
+
+![Movexa Project 3](Images/WhatsApp%20Image%202026-12-23%20at%2010.32.03%20PM%20%281%29.jpeg)
+
+![Movexa Project 4](Images/WhatsApp%20Image%202026-12-23%20at%2010.32.03%20PM.jpeg)
